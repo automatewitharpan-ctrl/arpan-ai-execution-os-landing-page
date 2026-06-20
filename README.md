@@ -1,5 +1,9 @@
 # Arpan Saxena — AI Execution OS Landing Page
 
+Live URL: https://arpan-ai-execution-os-landing-automatewitharpan-2641s-projects.vercel.app
+
+GitHub repo: https://github.com/automatewitharpan-ctrl/arpan-ai-execution-os-landing-page
+
 A static, conversion-focused landing page built from Arpan Saxena's personal branding documents:
 
 - `/home/arpan/personal-brand/arpan_saxena_one_page_brand_sheet.md`
